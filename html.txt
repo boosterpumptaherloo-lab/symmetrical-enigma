@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>خدمات پمپیران طاهرلو</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Tahoma;
+      background: #0e2a35;
+      color: white;
+    }
+    header {
+      background: #021f2a;
+      padding: 15px;
+      font-size: 22px;
+      font-weight: bold;
+      text-align: center;
+    }
+    .hero {
+      background: #093845;
+      text-align: center;
+      padding: 30px 10px;
+    }
+    .hero img {
+      width: 80%;
+      max-width: 400px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+    .buttons a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 25px;
+      background: #00bcd4;
+      color: black;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    .section {
+      background: #062f3b;
+      margin: 15px;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+    }
+    .card {
+      background: #0d3c4a;
+      width: 150px;
+      padding: 10px;
+      border-radius: 10px;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    footer {
+      background: #021f2a;
+      text-align: center;
+      padding: 10px;
+      font-size: 14px;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 15px;
+      left: 15px;
+      background: #25d366;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>خدمات پمپیران طاهرلو</header>
+
+<!-- اسلایدر عکس -->
+<div class="hero">
+  <img src="https://images.unsplash.com/photo-1581092334700-2b8c38b2ff3c" alt="پمپ صنعتی">
+  <h1>خدمات تخصصی پمپ و دیزل ژنراتور</h1>
+  <p>فروش، نصب و تعمیر انواع بوستر پمپ، پمپ و دیزل ژنراتور</p>
+
+  <div class="buttons">
+    <a href="tel:09125009015">تماس با ما</a>
+    <a href="https://wa.me/989125009015">واتساپ</a>
+  </div>
+</div>
+
+<!-- خدمات -->
+<div class="section">
+  <h2>خدمات ما</h2>
+  <div class="services">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600508774634-4e11d34730e2">
+      <p>نصب بوستر پمپ</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581092160622-808423d1d67b">
+      <p>تعمیر پمپ صنعتی</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1565610222536-ef125c59da2e">
+      <p>دیزل ژنراتور</p>
+    </div>
+
+  </div>
+</div>
+
+<!-- درباره ما -->
+<div class="section">
+  <h2>درباره ما</h2>
+  <p>
+    پمپیران طاهرلو با سال‌ها تجربه در زمینه فروش، نصب و تعمیر انواع تجهیزات صنعتی،
+    آماده خدمت‌رسانی به شما عزیزان است.
+  </p>
+</div>
+
+<!-- تماس با ما -->
+<div class="section">
+  <h2>تماس با ما</h2>
+  <p>📞 موبایل: 09125009015</p>
+  <p>☎️ تلفن ثابت: 021-55521268</p>
+</div>
+
+<a class="whatsapp" href="https://wa.me/989125009015">واتساپ</a>
+
+<footer>
+  © تمامی حقوق متعلق به خدمات پمپیران طاهرلو می‌باشد
+</footer>
+
+</body>
+</html>
